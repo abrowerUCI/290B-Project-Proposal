@@ -1,0 +1,27 @@
+name: cars-ml
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  # Core Scientific & Geometry Tools (ARM64 native)
+  - numpy<2.0
+  - scipy
+  - pandas
+  - pillow
+  - opencv
+  - shapely
+  - pyquaternion
+  - matplotlib
+  - tqdm
+  # Interactive Notebooks
+  - jupyterlab
+  - ipykernel
+  # Pip packages (PyTorch with MPS + nuScenes + Vision Backbones)
+  - pip:
+      - torch
+      - torchvision
+      - timm
+      - transformers
+      - nuscenes-devkit
